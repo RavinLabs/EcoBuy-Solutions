@@ -22,7 +22,7 @@ The detailed request sequence and four-week delivery baseline are in [docs/figur
 
 The PoC is deployed in `eu-north-1` under an active AWS Free account plan. The storefront is [live on CloudFront](https://d17lpky83qiyj0.cloudfront.net/). Live checks returned HTTP 200 for the site and catalogue, four products, a successful CORS preflight, a stored and read-back mock order, and HTTP 403 for direct S3 access. See [the verification evidence](evidence/aws/cli/deployment-verification-2026-12-25.md).
 
-The CloudWatch smoke-test snapshot showed five Lambda invocations, zero Lambda errors, and zero API Gateway 5xx responses. Cost Explorer showed USD 0.00 account-level daily cost for 25 December 2026; this is not a one-month final bill or project-only attribution. The account has no configured AWS Budget and must not be upgraded for this PoC. Console screenshots and the final university report remain to be prepared.
+The CloudWatch smoke-test snapshot showed five Lambda invocations, zero Lambda errors, and zero API Gateway 5xx responses. Cost Explorer showed USD 0.00 account-level daily cost for 25 December 2026; this is not a one-month final bill or project-only attribution. The account has no configured AWS Budget and must not be upgraded for this PoC. The project is published at [RavinLabs/EcoBuy-Solutions](https://github.com/RavinLabs/EcoBuy-Solutions); Console screenshots and the final university report remain to be prepared.
 
 ## Start here
 

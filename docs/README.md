@@ -62,7 +62,7 @@ Application source is in the repository-level [src/](../src/README.md) folder. T
 - The assignment brief describes a general 12-month Free Tier. This account's current plan is verified as Free/Active and expires on 19 June 2027; do not upgrade it for this PoC.
 - AWS Console screenshots have not been captured. The CLI and HTTP evidence is real and sanitized; add console screenshots only after checking that no account identifiers, credentials, or unwanted personal details are visible.
 - The deployed configuration and measured cost evidence are documented, but a paid-plan AWS Pricing Calculator estimate still needs a clearly labelled traffic scenario.
-- The final Word report, AWS Console screenshots, GitHub publication, and end-of-project cleanup review remain outstanding.
+- The final Word report, AWS Console screenshots, and end-of-project cleanup review remain outstanding. The repository is published at [RavinLabs/EcoBuy-Solutions](https://github.com/RavinLabs/EcoBuy-Solutions).
 
 ## Evidence and academic integrity
 
