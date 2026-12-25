@@ -4,9 +4,9 @@
 
 The PoC uses a small serverless application. Amazon CloudFront delivers static content from a private Amazon S3 bucket using Origin Access Control (OAC). The browser calls an HTTPS API endpoint in API Gateway. API Gateway invokes AWS Lambda, which reads or writes sample records in Amazon DynamoDB. CloudWatch provides application and API metrics and logs (Amazon Web Services [AWS], n.d.-i, n.d.-n, n.d.-o, n.d.-p, n.d.-u, n.d.-v).
 
-![EcoBuy deployed AWS proof-of-concept architecture](figures/architecture-overview.svg)
+![EcoBuy deployed AWS proof of concept architecture](figures/architecture-overview.svg)
 
-**Figure 1. EcoBuy AWS proof-of-concept architecture.** Source: Author's own illustration. The diagram summarizes the deployed design; refer to the dated implementation evidence in [LIVE-001](../evidence/aws/cli/deployment-verification-2026-12-25.md) for verified resources and outcomes.
+**Figure 1. EcoBuy AWS proof of concept architecture.** Source: Author's own illustration. The diagram summarizes the deployed design; refer to the dated implementation evidence in [LIVE-001](../evidence/aws/cli/deployment-verification-2026-12-25.md) for verified resources and outcomes.
 
 ## 4.2 Request flows
 
