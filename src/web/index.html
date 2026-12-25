@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="EcoBuy proof-of-concept product catalogue and mock-order demonstration.">
+    <title>EcoBuy | Sustainable everyday goods</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./config.js"></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="EcoBuy home">
+        <span class="brand-mark" aria-hidden="true">E</span>
+        <span>EcoBuy</span>
+      </a>
+      <span class="header-note">Proof of concept</span>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Good choices, made simple</p>
+          <h1 id="hero-title">Everyday essentials with a lighter footprint.</h1>
+          <p class="hero-description">A small sample catalogue for the EcoBuy AWS architecture demonstration.</p>
+          <a class="primary-link" href="#catalogue">Explore the catalogue <span aria-hidden="true">↓</span></a>
+        </div>
+        <aside class="demo-callout" aria-label="Demonstration notice">
+          <span class="callout-icon" aria-hidden="true">i</span>
+          <div>
+            <strong>Demo only</strong>
+            <p>This proof of concept creates mock orders only. No payment or customer details are collected.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="catalogue-section" id="catalogue" aria-labelledby="catalogue-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">EcoBuy selection</p>
+            <h2 id="catalogue-title">Featured products</h2>
+          </div>
+          <p id="catalogue-status" class="status" role="status" aria-live="polite">Connecting to the demo catalogue…</p>
+        </div>
+        <div id="product-list" class="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="order-panel" aria-labelledby="order-title">
+        <div class="order-copy">
+          <p class="eyebrow">Try the API flow</p>
+          <h2 id="order-title">Create a mock order</h2>
+          <p>Select products above, then submit a demo request. This does not create a real purchase.</p>
+        </div>
+        <div class="order-action">
+          <p id="cart-summary" class="cart-summary">No items selected.</p>
+          <button id="submit-order" class="primary-button" type="button" disabled>Submit mock order</button>
+          <p id="order-status" class="status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>EcoBuy AWS PoC</span>
+      <span>Fictional storefront · synthetic data · no payment processing</span>
+    </footer>
+  </body>
+</html>

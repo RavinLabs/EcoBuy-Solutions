@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440" role="img" aria-labelledby="title desc">
+  <title id="title">EcoBuy AWS proof-of-concept architecture</title>
+  <desc id="desc">A customer browser receives static assets through Amazon CloudFront from a private S3 origin protected by Origin Access Control. The browser calls a regional API Gateway HTTP API, which invokes Lambda and DynamoDB. CloudWatch collects operational telemetry. The AWS Region is Stockholm, eu-north-1.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#eef3fa"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#10233f" flood-opacity=".10"/></filter>
+    <marker id="arrow" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" refX="12" refY="7" orient="auto"><path d="M1 1L12 7 1 13" fill="none" stroke="#2864dc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-teal" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" refX="12" refY="7" orient="auto"><path d="M1 1L12 7 1 13" fill="none" stroke="#12877d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-dash" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" refX="12" refY="7" orient="auto"><path d="M1 1L12 7 1 13" fill="none" stroke="#65758b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <style>
+      text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#16263d}
+      .eyebrow{font-size:22px;font-weight:700;letter-spacing:3px;fill:#52647d}
+      .heading{font-size:54px;font-weight:750;letter-spacing:-1.4px}
+      .sub{font-size:25px;fill:#52647d}
+      .card{fill:#fff;stroke:#dbe4ef;stroke-width:2}
+      .service{font-size:27px;font-weight:720}
+      .provider{font-size:19px;font-weight:700;letter-spacing:1.5px;fill:#62738b}
+      .body{font-size:20px;fill:#506178}
+      .tiny{font-size:18px;fill:#62738b}
+      .pill{font-size:17px;font-weight:700;letter-spacing:.7px}
+      .flow{font-size:18px;font-weight:700;fill:#2864dc}
+      .region{font-size:21px;font-weight:750;letter-spacing:1px;fill:#23456f}
+      .divider{stroke:#dce5f0;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="2560" height="1440" rx="44" fill="url(#bg)"/>
+  <text x="100" y="106" class="eyebrow">ECOBUY • TASK 1 • DEPLOYED PROOF OF CONCEPT</text>
+  <text x="100" y="184" class="heading">A globally delivered storefront with a regional serverless API</text>
+  <text x="100" y="232" class="sub">Static content uses edge caching; catalogue and mock-order operations use managed services in eu-north-1.</text>
+
+  <rect x="1100" y="285" width="1370" height="810" rx="34" fill="#f3f7fc" stroke="#9eb5d1" stroke-width="3" stroke-dasharray="12 10"/>
+  <rect x="1140" y="260" width="520" height="52" rx="26" fill="#e1ebf8"/>
+  <text x="1170" y="295" class="region">AWS REGION • STOCKHOLM • eu-north-1</text>
+
+  <g filter="url(#shadow)">
+    <rect x="100" y="530" width="400" height="240" rx="28" class="card"/>
+    <rect x="620" y="530" width="390" height="240" rx="28" class="card"/>
+    <rect x="1190" y="355" width="510" height="220" rx="28" class="card"/>
+    <rect x="1190" y="685" width="350" height="230" rx="28" class="card"/>
+    <rect x="1645" y="685" width="350" height="230" rx="28" class="card"/>
+    <rect x="2100" y="685" width="320" height="230" rx="28" class="card"/>
+    <rect x="1420" y="955" width="920" height="100" rx="25" fill="#fff" stroke="#cbd7e5" stroke-width="2"/>
+  </g>
+
+  <rect x="130" y="560" width="120" height="32" rx="16" fill="#eaf1fa"/>
+  <text x="150" y="583" class="pill" fill="#385a82">CLIENT</text>
+  <text x="130" y="638" class="service">Customer browser</text>
+  <text x="130" y="678" class="body">Loads the storefront and calls</text>
+  <text x="130" y="708" class="body">the demo API over HTTPS</text>
+  <text x="130" y="746" class="tiny">No real customer or payment data</text>
+
+  <rect x="650" y="560" width="178" height="32" rx="16" fill="#e9f1ff"/>
+  <text x="670" y="583" class="pill" fill="#2864dc">GLOBAL EDGE</text>
+  <text x="650" y="638" class="provider">AMAZON</text>
+  <text x="650" y="675" class="service">CloudFront</text>
+  <text x="650" y="715" class="body">Caches static site assets near</text>
+  <text x="650" y="745" class="body">users where edge coverage allows</text>
+
+  <rect x="1220" y="385" width="176" height="32" rx="16" fill="#e9f7f3"/>
+  <text x="1240" y="408" class="pill" fill="#12877d">PRIVATE ORIGIN</text>
+  <text x="1220" y="463" class="provider">AMAZON</text>
+  <text x="1220" y="500" class="service">S3 static assets</text>
+  <text x="1220" y="539" class="body">Block Public Access on; bucket policy</text>
+  <text x="1220" y="566" class="body">permits this distribution through OAC</text>
+
+  <rect x="1220" y="715" width="140" height="32" rx="16" fill="#edf2ff"/>
+  <text x="1240" y="738" class="pill" fill="#2864dc">HTTPS API</text>
+  <text x="1220" y="793" class="provider">AMAZON</text>
+  <text x="1220" y="830" class="service">API Gateway</text>
+  <text x="1220" y="870" class="body">HTTP API routes:</text>
+  <text x="1220" y="899" class="tiny">GET /products • POST /demo-orders</text>
+
+  <rect x="1675" y="715" width="145" height="32" rx="16" fill="#fff4e7"/>
+  <text x="1695" y="738" class="pill" fill="#b86611">ON DEMAND</text>
+  <text x="1675" y="793" class="provider">AWS</text>
+  <text x="1675" y="830" class="service">Lambda</text>
+  <text x="1675" y="870" class="body">Validates requests and reads</text>
+  <text x="1675" y="899" class="body">or writes synthetic records</text>
+
+  <rect x="2130" y="715" width="132" height="32" rx="16" fill="#e9f7f3"/>
+  <text x="2150" y="738" class="pill" fill="#12877d">ON DEMAND</text>
+  <text x="2130" y="793" class="provider">AMAZON</text>
+  <text x="2130" y="830" class="service">DynamoDB</text>
+  <text x="2130" y="870" class="body">Catalogue and demo</text>
+  <text x="2130" y="899" class="body">orders in one table</text>
+
+  <rect x="1450" y="978" width="215" height="34" rx="17" fill="#eef2f6"/>
+  <text x="1470" y="1002" class="pill" fill="#52647d">OBSERVABILITY</text>
+  <text x="1690" y="1000" class="service" style="font-size:24px">Amazon CloudWatch</text>
+  <text x="1690" y="1030" class="tiny">API/Lambda metrics, logs, alarms where configured</text>
+
+  <path d="M500 650H620" fill="none" stroke="#2864dc" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="505" y="625" class="flow">HTTPS static</text>
+  <path d="M1010 610H1100V465H1190" fill="none" stroke="#12877d" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="1020" y="635" class="flow" style="fill:#12877d">origin fetch • OAC</text>
+  <path d="M500 735V845H1160V800H1190" fill="none" stroke="#2864dc" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="735" y="828" class="flow">HTTPS • catalogue / demo order</text>
+  <path d="M1540 800H1645" fill="none" stroke="#2864dc" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="1543" y="772" class="flow">invoke</text>
+  <path d="M1995 800H2100" fill="none" stroke="#2864dc" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="1998" y="772" class="flow">query / put</text>
+  <path d="M1370 915V950H1395V1003H1420" fill="none" stroke="#65758b" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#arrow-dash)"/>
+  <path d="M1818 915V955" fill="none" stroke="#65758b" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#arrow-dash)"/>
+
+  <rect x="100" y="1155" width="2360" height="170" rx="28" fill="#10233f"/>
+  <text x="145" y="1210" style="font:700 21px Inter,'Segoe UI',Arial,sans-serif;letter-spacing:2px;fill:#9eb9dc">COST AND SCOPE GUARDRAILS</text>
+  <text x="145" y="1260" style="font:600 25px Inter,'Segoe UI',Arial,sans-serif;fill:#fff">AWS Budgets and billing alerts can support owner review; scheduled cleanup limits idle-resource exposure.</text>
+  <text x="145" y="1300" style="font:400 20px Inter,'Segoe UI',Arial,sans-serif;fill:#cfdaea">PoC boundary: one application Region, synthetic data, mock orders only. Actual charges and Free Tier eligibility must be verified in the account.</text>
+</svg>

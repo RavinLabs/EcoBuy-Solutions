@@ -1,0 +1,24 @@
+# Course materials and submissions
+/Full Guidelines to Learn/
+/Project Tasks/
+/Submissions/
+
+# Local AWS configuration and credentials
+.env
+.env.*
+!.env.example
+src/web/config.js
+
+# Local dependencies and build/package output
+node_modules/
+.aws-sam/
+aws-sam/build/
+*.deploy.zip
+
+# Unredacted evidence and private account output
+/evidence/aws/private/
+/evidence/aws/cli/private/
+
+# Key material
+*.pem
+*.key

@@ -1,0 +1,16 @@
+{
+    "CapturedAtUtc":  "2026-12-25T02:04:39Z",
+    "AccountPlan":  "FREE",
+    "AccountPlanStatus":  "ACTIVE",
+    "Region":  "eu-north-1",
+    "CloudFrontStatus":  "Deployed",
+    "StorefrontHttpStatus":  200,
+    "CatalogueHttpStatus":  200,
+    "ProductCount":  4,
+    "CorsPreflightHttpStatus":  204,
+    "CorsOriginMatchesStorefront":  true,
+    "MockOrderHttpStatus":  201,
+    "DynamoDbReadbackStatus":  "DEMO",
+    "DynamoDbReadbackTotalCents":  4200,
+    "DirectS3HttpStatus":  403
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "PK": "CATALOG",
+    "SK": "PRODUCT#reusable-bottle",
+    "productId": "reusable-bottle",
+    "name": "Recycled steel bottle",
+    "category": "On the go",
+    "description": "A durable bottle for daily refills and fewer single-use containers.",
+    "priceCents": 2400
+  },
+  {
+    "PK": "CATALOG",
+    "SK": "PRODUCT#cotton-tote",
+    "productId": "cotton-tote",
+    "name": "Organic cotton tote",
+    "category": "Everyday carry",
+    "description": "A simple reusable bag for errands and market visits.",
+    "priceCents": 1600
+  },
+  {
+    "PK": "CATALOG",
+    "SK": "PRODUCT#bamboo-brush",
+    "productId": "bamboo-brush",
+    "name": "Bamboo dish brush",
+    "category": "Home care",
+    "description": "A practical plant-based handle with a replaceable brush head.",
+    "priceCents": 900
+  },
+  {
+    "PK": "CATALOG",
+    "SK": "PRODUCT#linen-napkins",
+    "productId": "linen-napkins",
+    "name": "Linen table napkins",
+    "category": "Home",
+    "description": "Washable cloth napkins for everyday meals and gatherings.",
+    "priceCents": 2200
+  }
+]

@@ -1,0 +1,10 @@
+{
+    "CapturedAtUtc":  "2026-12-25T02:07:37Z",
+    "CostDate":  "2026-12-25",
+    "Scope":  "Account-level daily UnblendedCost, not project-attributed",
+    "AmountUsd":  0,
+    "BudgetConfigured":  false,
+    "AccountPlan":  "FREE",
+    "AccountPlanStatus":  "ACTIVE",
+    "Caveat":  "Daily Cost Explorer result is not the final one-month project cost."
+}
