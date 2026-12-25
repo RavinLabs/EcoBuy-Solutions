@@ -17,8 +17,9 @@ The PoC was deployed and verified through the AWS CLI. This walkthrough collects
 
 | Evidence ID | Console path and resource | Show in the screenshot | Caption and limitation |
 |---|---|---|---|
-| E-00 | CloudFormation, Stacks, `ecobuy-poc` and `ecobuy-poc-assets` | Both stack names and their `CREATE_COMPLETE` status | Confirms AWS created the project stacks. Capture a fresh view at the time of the screenshot. |
-| E-01 | S3, bucket `ecobuy-poc-storefrontbucket-xpskypi1hldj`, Properties | Region, Block Public Access, and default encryption | Supports the private, encrypted storefront-origin design. |
+| E-00 | CloudFormation, Stacks, `ecobuy-poc` and `ecobuy-poc-assets` | Both stack names and their `CREATE_COMPLETE` status | Use the stack list or capture each stack status page separately. Capture a fresh view. |
+| E-01A | S3, bucket `ecobuy-poc-storefrontbucket-xpskypi1hldj`, Permissions | All four bucket level Block Public Access settings | Supports the private storefront origin. Do not change any setting. |
+| E-01B | S3, bucket `ecobuy-poc-storefrontbucket-xpskypi1hldj`, Properties | Region and default encryption set to AES256 | Supports the encrypted storage design. Do not change any setting. |
 | E-02 | CloudFront, distribution `E1NMK3B9104AI8`, General and Origins tabs | Deployed status, HTTPS behavior, S3 origin, and Origin Access Control | CloudFront is a global service; the Region selector does not apply to the distribution. |
 | E-03 | Lambda, function `ecobuy-poc-api`, Configuration | Runtime, architecture, memory, timeout, and execution role | Shows the deployed compute configuration. |
 | E-04 | IAM, Roles, role attached to `ecobuy-poc-api` | Allowed DynamoDB actions and the table/log-group scope | The role ARN contains an account number. Keep the original private and redact that number in the report copy. |
@@ -32,7 +33,7 @@ The PoC was deployed and verified through the AWS CLI. This walkthrough collects
 
 ## 17.4 File names and register update
 
-Use descriptive names such as `E-01-s3-bucket-properties-original.png` for private originals and `E-01-s3-bucket-properties-report.png` for reviewed copies. Add capture time, resource, result supported, and redaction status to the evidence register in [10-verification-and-evidence.md](10-verification-and-evidence.md). Keep the original screenshots out of public GitHub.
+Use descriptive names such as `E-01A-s3-public-access-original.png` and `E-01B-s3-encryption-original.png` for private originals. Use matching names ending in `report.png` for reviewed copies. Add capture time, resource, result supported, and redaction status to the evidence register in [10-verification-and-evidence.md](10-verification-and-evidence.md). Keep the original screenshots out of public GitHub.
 
 ## 17.5 Final screenshot review
 

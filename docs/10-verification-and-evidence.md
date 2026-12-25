@@ -28,8 +28,9 @@
 
 | Evidence ID | Screenshot | What it proves |
 |---|---|---|
-| E-00 | CloudFormation stack status | Both project stacks exist and are `CREATE_COMPLETE` |
-| E-01 | S3 bucket properties | Bucket exists, Region, Block Public Access, and encryption |
+| E-00 | CloudFormation stack status | Both project stacks exist and are `CREATE_COMPLETE`; use the stack list or separate status screenshots |
+| E-01A | S3 bucket Permissions | Bucket level Block Public Access settings |
+| E-01B | S3 bucket Properties | Bucket Region and default encryption |
 | E-02 | CloudFront distribution and origin | Global delivery setup and OAC origin relationship |
 | E-03 | Lambda configuration | Function runtime, memory, timeout, and role selection |
 | E-04 | Lambda execution-role policy | Scoped DynamoDB and logging permissions |
